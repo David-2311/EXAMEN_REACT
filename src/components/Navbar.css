@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+/* Header */
+.Header {
+  background: #ff6b6b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid black;
+}
+
+/* Navbar que se encuentra ubicado a la derecha  */
+.Navbar {
+  display: flex;
+  justify-content: flex-end;
+  background: #4dabf7;
+  padding: 10px;
+  border-bottom: 3px solid black;
+}
+
+.Navbar a {
+  color: purple;
+  text-decoration: none;
+  margin-left: 12px;
+  font-weight: bold;
+}
+
+/* Contenedor central */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+/* Sections */
+.Section {
+  flex: 1;
+  background: #69db7c;
+  padding: 20px;
+  border: 3px solid black;
+  text-align: center;
+}
+
+/* Aside */
+.Aside {
+  width: 200px;
+  background: #ffd43b;
+  padding: 20px;
+  border: 3px solid black;
+  text-align: center;
+}
+
+/* Footer */
+.Footer {
+  background: #804f85;
+  color: black;
+  text-align: center;
+  padding: 35px;
+  border-top: 3px solid black;
+}
